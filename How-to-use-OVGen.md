@@ -1,1 +1,77 @@
-\<placeholder\>
+This page covers how to use OVGen. (Documented by [StinkerB06](https://github.com/StinkerB06))
+
+***
+
+# Downloading
+
+The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/releases) tab of the OVGen repository. Download **OVGen-x64.zip** for a 64-bit operating system or **OVGen-x86.zip** for a 32-bit operating system. The files MUST be extracted for use.
+
+***
+
+# Interface
+
+OVGen is sometimes prone to crashes, so use the program at your own risk.
+
+When you open up OVGen, it greets you with an interface. The rendering area is on the left, and the options and WAV files are on the right.
+
+***
+
+# Rendering section
+
+There are some options for customizing the visuals, which are:
+
+## No file writing (preview only)
+Used to test your settings of the entire project. When you're finished testing, disable this option.
+## Smooth Line
+Uses anti-aliasing to make the waveforms less sharp.
+## Framerate
+How many frames are output within one second of the project. 60 is for NTSC monitors and 50 is for PAL monitors. If you have a 100Hz monitor for instance, use 100 to make full advantage.
+## Columns
+The number of columns each channel will be separated into.
+## Line Width
+How thick the waveform lines are, in pixels.
+## CRT Style
+The waveforms appear blurry as if they were represented on a CRT oscilloscope.
+## Draw Grid and Draw Middle Line
+The grid is a set of lines making a rectangle space for each channel. The middle lines are horizontal lines that appear across the zero-amplitudes of all channels.
+## Canvas Size
+The output resolution of the project in "(Width)x(Height)" pixels.
+## Flow Direction
+The way multi-channel visualizations are oriented on the screen.
+## Show Output
+This option is not listed in the Rendering options and is instead located at the upper-right corner of the preview plane. Check this option if you want to see the projects' rendering in real time. Uncheck if you're worried of your systems' performance. Enabling the option is important for previewing your settings.
+
+***
+
+# Files section
+
+This includes an option to output the video to MP4 format with [FFMPEG](https://ffmpeg.zeranoe.com/builds/) (separate download) + command line and master audio specification (otherwise export each frame as a PNG image), and a manager for the visualizer's own WAV files.
+
+The file management includes the options to add WAV files, remove WAV files, swap channels, and configuring channels. Channels can be configured by the **gear** icon, or by double-clicking a WAV file. You can also configure all channels at once using **Set All**.
+
+***
+
+# Channel configuration
+
+These options are per-channel-specific.
+
+## Channel Label
+Channel labels can help name the channels if a viewer doesn't understand what is going on.
+## Algorithm
+The algorithm to use, depending on wave complexity. Refer to **what-algorithm-to-use.txt** for more information.
+## Horizontal time
+The scale of the waveform view, in milliseconds.
+## Trigger level
+If you don't use **Auto Trigger**, then this option is useful for offset waves.
+## Amplify
+Makes the amplitude of the channel higher. The synonym of normalization.
+## Max Scan Time
+(placeholder)
+## Audio channel
+You can either mix all channels in the WAV file to scope, or solo a single channel. A WAV with up to 256 channels may work.
+
+***
+
+# Exporting
+
+Save the output to a location on your computer. Disable **No file writing** and click **Start**.
