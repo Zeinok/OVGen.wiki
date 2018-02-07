@@ -1,4 +1,4 @@
-This page covers how to use OVGen. (Documented by [StinkerB06](https://github.com/StinkerB06))
+This page covers how to use OVGen.
 
 ***
 
@@ -49,6 +49,8 @@ This includes an option to output the video to MP4 format with [FFMPEG](https://
 
 The file management includes the options to add WAV files, remove WAV files, swap channels, and configuring channels. Channels can be configured by the **gear** icon, or by double-clicking a WAV file. You can also configure all channels at once using **Set All**.
 
+You can have 256 channel at maximum, make sure all WAV files you loaded are in the same sample rate.
+
 ***
 
 # Channel configuration
@@ -56,13 +58,15 @@ The file management includes the options to add WAV files, remove WAV files, swa
 These options are per-channel-specific.
 
 ## Channel Label
-Channel labels can help name the channels if a viewer doesn't understand what is going on.
+Channel label can help name the channel if a viewer doesn't understand what is going on.
 ## Algorithm
-The algorithm to use, depending on wave complexity. Refer to **what-algorithm-to-use.txt** for more information.
+The algorithm to use, depending on wave complexity. Refer to [What algorithm to use](https://github.com/Zeinok/OVGen/wiki/What-algorithm-to-use) for more information.
 ## Horizontal time
 The scale of the waveform view, in milliseconds.
 ## Trigger level
 If you don't use **Auto Trigger**, then this option is useful for offset waves.
+## External Trigger
+<placeholder>
 ## Amplify
 Makes the amplitude of the channel higher. The synonym of normalization.
 ## Max Scan Time
