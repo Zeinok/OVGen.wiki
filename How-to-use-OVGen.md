@@ -66,11 +66,11 @@ The scale of the waveform view, in milliseconds.
 ## Trigger level
 If you don't use **Auto Trigger**, then this option is useful for offset waves.
 ## External Trigger
-<placeholder>
+You can load an audio file and use it as trigger source.
 ## Amplify
 Makes the amplitude of the channel higher. The synonym of normalization.
 ## Max Scan Time
-(placeholder)
+You can define the limit of an algorithm here, it's multiplied with horizontal time. 
 ## Audio channel
 You can either mix all channels in the WAV file to scope, or solo a single channel. A WAV with up to 256 channels may work.
 
