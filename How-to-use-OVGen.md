@@ -24,6 +24,8 @@ There are some options for customizing the visuals, which are:
 Used to test your settings of the entire project. When you're finished testing, disable this option.
 ## Smooth Line
 Uses anti-aliasing to make the waveforms less sharp.
+## Background Color
+Changes the background color of the entire video.
 ## Framerate
 How many frames are output within one second of the project. 60 is for NTSC monitors and 50 is for PAL monitors. If you have a 100Hz monitor for instance, use 100 to make full advantage.
 ## Columns
@@ -32,8 +34,10 @@ The number of columns each channel will be separated into.
 How thick the waveform lines are, in pixels.
 ## CRT Style
 The waveforms appear blurry as if they were represented on a CRT oscilloscope.
-## Draw Grid and Draw Middle Line
-The grid is a set of lines making a rectangle space for each channel. The middle lines are horizontal lines that appear across the zero-amplitudes of all channels.
+## Grid
+The grid is a set of lines making a rectangular space for each channel. You can also change its line thickness and color, or to not render it.
+## Middle Line
+The middle lines are horizontal lines that appear across the zero-amplitudes of all channels. Has the same line thickness, color, and disabling features as the Grid.
 ## Canvas Size
 The output resolution of the project in "(Width)x(Height)" pixels.
 ## Flow Direction
