@@ -3,7 +3,7 @@
 Good for any really basic waveforms (Square, Saw, ect.)  
 Wave can be complicated as long it stays under the "Zero Line"
 
-Ex. NES Chiptune (No DCPM)
+Ex. NES Chiptune (No DPCM)
 
 # Peak Speed
 Default. Slow but stable for all waveforms.  
@@ -46,3 +46,10 @@ If a wave perfectly matches the frame rate, it is the
 best trigger out of all of them.
 
 Ex. A finely tuned Modular Synth
+
+# External Trigger
+[Read this if you don't know what an external trigger is.](https://electronics.stackexchange.com/questions/240251/how-does-external-trigger-work-in-an-oscilloscope)
+
+Works exactly how a physical oscilloscope would function. Best trigger out of all.
+	
+Ex. Anything that doesn't have polyphony
