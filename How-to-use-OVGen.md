@@ -68,9 +68,9 @@ The algorithm to use, depending on wave complexity. Refer to [What algorithm to 
 ## Horizontal time
 The scale of the waveform view, in milliseconds.
 ## Trigger level
-If you don't use **Auto Trigger**, then this option is useful for offset waves.
+If you don't use **Auto Trigger** or **Peak Speed**, then this option is useful for offset waves.
 ## External Trigger
-You can load an audio file and use it as trigger source.
+You can load an audio file and use it as trigger source, make sure it have same sample rate and synced with the WAV file to scope.
 ## Amplify
 Makes the amplitude of the channel higher. The synonym of normalization.
 ## Max Scan Time
