@@ -1,4 +1,4 @@
-# Zero Crossing
+# Rising Edge
 
 Good for any really basic waveforms (Square, Saw, ect.)  
 Wave can be complicated as long it stays under the "Zero Line"
@@ -34,12 +34,6 @@ Sum up the absolute amplification value every zero-cross, and pick the biggest v
 Good for "sync" waves, Amplitude Modulation, and Ring Modulation  
 
 Ex. Complicated C64 Chiptune
-# Auto Trigger
-Seek for highest and lowest value, calculate the average, and set it as trigger value.  
-Good if the wave is simple, and has DC offset. (Currently the only 
-trigger that triggers on a wave doesn't cross the "Zero Line").
-
-Ex. VOSIM
 
 # None
 If a wave perfectly matches the frame rate, it is the 
