@@ -65,6 +65,10 @@ These options are per-channel-specific.
 
 ## Channel Label
 Channel label can help name the channel if a viewer doesn't understand what is going on.
+## Set Wave Color
+Changes the color of the channel itself.
+## Pulse width modulated color
+Modifies the color of the channel on the fly, depending of what duty cycle it's playing. This ignores **Set Wave Color**.
 ## Algorithm
 The algorithm to use, depending on wave complexity. Refer to [What algorithm to use](https://github.com/Zeinok/OVGen/wiki/What-algorithm-to-use) for more information.
 ## Horizontal time
