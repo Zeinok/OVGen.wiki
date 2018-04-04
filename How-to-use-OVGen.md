@@ -10,8 +10,6 @@ The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/rele
 
 # Interface
 
-OVGen is sometimes prone to crashes, so use the program at your own risk.
-
 When you open up OVGen, it greets you with an interface. The rendering area is on the left, and the options and WAV files are on the right.
 
 ***
