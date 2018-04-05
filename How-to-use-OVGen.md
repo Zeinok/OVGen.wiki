@@ -4,7 +4,7 @@ This page covers how to use OVGen.
 
 # Downloading
 
-The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/releases) tab of the OVGen repository. Download **OVGen-x64.zip** for a 64-bit operating system or **OVGen-x86.zip** for a 32-bit operating system. The files MUST be extracted for use.
+The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/releases) tab of the OVGen repository. Download **OVGen-x64.zip**, which means OVGen currently is only out for 64-bit Windows systems. 32-bit Windows support was dropped because of [StinkerB06](https://www.youtube.com/watch?v=6fKZidgTiOY), though he has a back-up copy here:. The files MUST be extracted for use.
 
 ***
 
@@ -25,7 +25,7 @@ Uses anti-aliasing to make the waveforms less sharp.
 ## Background Color
 Changes the background color of the entire video.
 ## Framerate
-How many frames are output within one second of the project. 60 is for NTSC monitors and 50 is for PAL monitors. If you have a 100Hz monitor for instance, use 100 to make full advantage.
+How many frames are output within one second of the project. 60 is for NTSC rate and 50 is for PAL rate. If you have a 100Hz monitor for instance, use 100 to make full advantage.
 ## Columns
 The number of columns each channel will be separated into.
 ## Line Width
@@ -47,9 +47,9 @@ This option is not listed in the Rendering options and is instead located at the
 
 # Files section
 
-This includes an option to output the video to MP4 format with [FFMPEG](https://ffmpeg.zeranoe.com/builds/) (separate download) + command line and master audio specification (otherwise export each frame as a PNG image), and a manager for the visualizer's own WAV files. Since FFMPEG requires Windows 7 or up, Windows Vista and XP users are limited to the PNG frame output.
+This includes an option to output the video to MP4 format with [FFMPEG](https://ffmpeg.zeranoe.com/builds/) (separate download) + command line and master audio specification (otherwise export each frame as a PNG image), and a manager for the visualizer's own WAV files. Since OVGen is x64-only at the moment, the 64-bit Windows version of FFMPEG is strongly recommended.
 
-The file management includes the options to add WAV files, remove WAV files, swap channels, and configure channels. Channels can be configured by the **gear** icon, or by double-clicking a WAV file. You can also configure all channels at once using **Set All**.
+The file manager includes the options to add WAV files, remove WAV files, swap channels, and configure channels. Channels can be configured by the **gear** icon, or by double-clicking a WAV file. You can also configure all channels at once using **Set All**.
 
 One neat trick is that you can select multiple WAV files in a row on the file explorer and import them all at once in one click.
 
