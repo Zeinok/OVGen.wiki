@@ -4,7 +4,8 @@ This page covers how to use OVGen.
 
 # Downloading
 
-The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/releases) tab of the OVGen repository. Download **OVGen-x64.zip**, which means OVGen currently is only out for 64-bit Windows systems. 32-bit Windows support was dropped because of [StinkerB06](https://www.youtube.com/watch?v=6fKZidgTiOY), though he has a back-up copy in the description in the linked YouTube video. The files MUST be extracted for use.
+The downloads are located in the [Releases](https://github.com/Zeinok/OVGen/releases) tab of the OVGen repository.  
+Download `OVGen-x64.zip` and extract the zip file and run `OVGen.exe`
 
 ***
 
