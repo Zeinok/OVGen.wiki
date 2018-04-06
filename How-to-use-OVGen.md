@@ -70,6 +70,8 @@ Changes the color of the channel itself.
 Modifies the color of the channel on the fly, depending of what duty cycle it's playing. This ignores **Set Wave Color**.
 ## Algorithm
 The algorithm to use, depending on wave complexity. Refer to [What algorithm to use](https://github.com/Zeinok/OVGen/wiki/What-algorithm-to-use) for more information.
+## Scan Phase
+This option is only for Max Length and Max Rectified Area algorithm, you can configure them to scan positive part or/and negative part.
 ## Horizontal time
 The scale of the waveform view, in milliseconds.
 ## Trigger level
@@ -78,6 +80,8 @@ If you don't use **Auto Trigger** or **Peak Speed**, then this option is useful 
 You can load an audio file and use it as trigger source, make sure it have same sample rate and synced with the WAV file to scope.
 ## Amplify
 Makes the amplitude of the channel higher. The synonym of normalization.
+## Auto Amplify
+The button besides amplify text box called [Auto], clicking this to make OVGen find the biggest amplify value
 ## Max Scan Time
 You can define the limit of an algorithm here, it's multiplied with horizontal time. 
 ## Audio channel
