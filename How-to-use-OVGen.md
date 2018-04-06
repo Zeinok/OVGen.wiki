@@ -79,7 +79,8 @@ If you don't use **Auto Trigger** or **Peak Speed**, then this option is useful 
 ## External Trigger
 You can load an audio file and use it as trigger source, make sure it have same sample rate and synced with the WAV file to scope.
 ## Amplify
-Makes the amplitude of the channel higher. The synonym of normalization.
+Makes the amplitude of the channel higher. The synonym of normalization.  
+Value can be decimal and negative.
 ## Auto Amplify
 The button besides amplify text box called [Auto], clicking this to make OVGen find the biggest amplify value
 ## Max Scan Time
