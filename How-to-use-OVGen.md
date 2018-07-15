@@ -19,4 +19,4 @@ You can set up how will your oscilloscope video's look in `Rendering` tab. For e
 
 Save the output to a location on your computer. Untick **No file writing** and click **Start**.  
 You'll probably worried about displaying output would slow down rendering, then you can untick `Show output` at the top right corner of preview box.  
-And if you have problems rendering video, please check out the output box at bottom, if you still don't know what's the problem, you can join our Discord server (https://discord.gg/YGxCwVv).
+And if you have problems rendering video, please check out the output box at bottom, when you still don't know what's the problem, you can join our Discord server (https://discord.gg/YGxCwVv).
